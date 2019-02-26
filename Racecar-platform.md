@@ -1,0 +1,3 @@
+The platform is based on 1/10th sized rally cars and the Nvidia Jetson TX 2 embedded super-computer. The platform houses the following major components, 1. RealSense ZR-300 RGB-D Camera which could get images up to 1080p @ 30Hz and get depth upto 628 × 628 @ 60fps 2. Hokuyo URG- 04LX-UG01 Laser having a scanning angle of 30◦ and a sampling rate of 10Hz and 3. Razor IMU containing the accelerometer, gyroscope and magnetometer programmed for sample rate of 50Hz and 4. Fully programmable VESC (Vedder Electronic Speed Controller) which controls both the brushless motor (forward/backward) and servo motor (steering).
+
+![](https://github.com/rajatsc/autonomous-race-car/blob/master/images/car_hardware.png)
